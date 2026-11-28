@@ -1,6 +1,6 @@
-# Zen Macro: CoC Bot for Windows PC
+# Zen Macro: The Best CoC Bot for Windows PC
 
-**Zen Macro is the CoC bot that automates almost everything in Clash of Clans:** farming, walls, buildings, lab, donations, Clan Games, Clan Capital and Builder Base. It runs on Windows PC through an Android emulator, and there is a free edition to start with.
+**Zen Macro is the best and fastest Clash of Clans bot.** It automates almost everything: farming, walls, buildings, lab, donations, Clan Games, Clan Capital and Builder Base. It runs on Windows PC through an Android emulator, and there is a free edition to start with.
 
 **Website and download: [zenmacro.shop](https://zenmacro.shop/)**
 
